@@ -44,3 +44,11 @@ _NO EXTENSION_    | default to JSON | http://ada.lynxlab.com/api/v1/users?id=xx
 
 Unless explictly stated, this is a **general rule** for the whole _ADA API_ system.
 
+## General Error HTTP status and message
+
+HTTP status code|_ADA API_ Response body|When does this happens?
+:---------------|:------|:----------------------
+400|URL is malformed|You tried to access an endpoint that does not exists, or passed parameters in an unsupported way
+400|Unsupported Output Format|You asked for an unsupported response format
+401|access_token is invalid or not authorized|Invalid or not authorized **OAuth2** access_token: this should never happen when using the _ADA PHP SDK_
+
