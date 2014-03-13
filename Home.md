@@ -1,1 +1,14 @@
-Welcome to the ada-php-sdk wiki!
+# Ada PHP SDK
+
+This is an _API_ wrapper _PHP_ library given as a facility to properly access _ADA API_. It automatically request an access token to the **OAuth2** _API_ endpoint and stores it in _PHP_ session, as well as requesting a new access token when the stored one is found expired.
+
+## Quickstart
+
+For a really quick start using the Ada PHP SDK please have a look at the [sample usage source code](https://github.com/lynxlab/ada-php-sdk/blob/master/example.php).
+
+## Documentation Index
+
+* Setup
+* Accessing the _ADA API_
+* Dealing with users: The **users** _API_ endpoint
+* Dealing with users'subscription to ADA courses: The **subscriptions** _API_ endpoint
