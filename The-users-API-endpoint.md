@@ -15,7 +15,7 @@ If the given `id` does not match any user (i.e. no user with the given id exists
 
 Else, you shall get an **HTTP 200-OK** response header together with a response body that will look like (assuming you did not asked for a return format as in the given example):
 ```json
-{"user_id":51,"name":"John","surname":"Smith","email":"johnsmith@foobar.com","username":"johnsmith@foobar.com","layout":"","address":null,"city":null,"province":null,"country":null,"tax_code":null,"birthdate":"01\/10\/1960","gender":null,"phone":null,"timezone":null,"zipcode":"","student_number":"","avatar":""}
+{"user_id":51,"name":"John","surname":"Smith","email":"johnsmith@foobar.com","username":"johnsmith@foobar.com","layout":"","address":null,"city":null,"province":null,"country":null,"tax_code":null,"birthdate":"01\/10\/1960","birthcity":"Palo Alto","birthprovince":"","gender":null,"phone":null,"timezone":null,"zipcode":"","student_number":"","avatar":""}
 ```
 
 Or, if you asked for an **XML** response:
@@ -35,6 +35,8 @@ Or, if you asked for an **XML** response:
 <country/>
 <tax_code/>
 <birthdate>01/10/1960</birthdate>
+<birthcity>Palo Alto</birthcity>
+<birthprovince/>
 <gender/>
 <phone/>
 <timezone/>
