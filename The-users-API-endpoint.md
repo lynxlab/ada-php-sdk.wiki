@@ -12,7 +12,7 @@ $user = $adasdk->get('users',array('username'=>'xx'));
 $user = $adasdk->get('users',array('email'=>'xx@yyyy.zzz'));
 ```
 
-If the given `id` does not match any user (i.e. no user with the given id exists) you will get an **HTTP 404-Not Found** response header together with the following response body:
+If the given `id`, `username` or `email` does not match any user (i.e. no user with the given passed field exists) you will get an **HTTP 404-Not Found** response header together with the following response body:
 ```json
 {"error_code":404,"error_message":"No User Found"}
 ```
