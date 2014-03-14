@@ -1,11 +1,15 @@
 This page explains how to get users details, save a new user in your _ADA_ platform, edit her data and possiblity delete her from the system.
 
 ## GET the user detail
-This is done by issuing a `GET` request to the `users` endpoint, passing a valid `id` for which to retreive the data.
+This is done by issuing a `GET` request to the `users` endpoint, passing a valid `id` for which to retreive the data. As an alternative, you can either pass the `username` or `email` parameter and the _API_ will look for a user with matching values.
 
 Sample _PHP_ code:
 ```php
 $user = $adasdk->get('users',array('id'=>xx));
+// OR
+$user = $adasdk->get('users',array('username'=>'xx'));
+// OR
+$user = $adasdk->get('users',array('email'=>'xx@yyyy.zzz'));
 ```
 
 If the given `id` does not match any user (i.e. no user with the given id exists) you will get an **HTTP 404-Not Found** response header together with the following response body:
