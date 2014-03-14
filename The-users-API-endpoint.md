@@ -58,6 +58,7 @@ Sample _PHP_ code:
 	$userArray['surname'] = 'Smith';
 	$userArray['email'] = 'johnsmith@foobar.com';
 	$userArray['birthdate'] = '01/10/1960'; // in DD/MM/YYYY format only
+	$userArray['birthcity'] = 'Palo Alto';
 	
 	/**
 	 * sends a post request to save the user and gets the response
