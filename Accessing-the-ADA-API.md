@@ -6,7 +6,7 @@ This paragraph describes how to access the _API_ endpoints in a _PHP_ applicatio
 
 1. Clone, Fork or download the source code
 
-2. Configure it with your Swithcer's client_id and secret provided by the _ADA_ platform:
+2. Configure it with your Switcher's client_id and secret provided by the _ADA_ platform:
     
     ```php    
     require_once 'src/AdaSdk.php';
@@ -22,7 +22,7 @@ This paragraph describes how to access the _API_ endpoints in a _PHP_ applicatio
     
 3. Instantiate a new AdaSdk object and use it:
     ```php
-    $adasdk = new \ADAsdk\AdaSdk($config);	
+    $adasdk = new \ADASdk\AdaSdk($config);	
 	/**
 	 * load a user in json format
 	 */
