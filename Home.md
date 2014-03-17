@@ -9,6 +9,7 @@ For a really quick start using the Ada PHP SDK please have a look at the [sample
 ## Documentation Index
 
 * [Setup] (https://github.com/lynxlab/ada-php-sdk/wiki/Setup)
+* [Obtaining an **OAuth2** access token] (https://github.com/lynxlab/ada-php-sdk/wiki/Obtaining-an-OAuth2-access-token)
 * [Accessing the _ADA API_] (https://github.com/lynxlab/ada-php-sdk/wiki/Accessing-the-ADA-API)
 * Dealing with users: [The **users** _API_ endpoint] (https://github.com/lynxlab/ada-php-sdk/wiki/The-users-API-endpoint)
 * Dealing with users'subscription to ADA courses: [The **subscriptions** _API_ endpoint] (https://github.com/lynxlab/ada-php-sdk/wiki/The-subscriptions-API-endpoint)
