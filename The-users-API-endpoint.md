@@ -80,6 +80,7 @@ If user is successfully saved, expect a response with an **HTTP 201-Created** st
 {"status":"SUCCESS","user_id":"52","message":"An error occoured while emailing the user.The confirmation email has not been sent, please contact the user directly."}
 ```
 Find in the `user_id` field the newly created user'id and in the **optional** `message` field some additional informations: in the example there was an error when emailing the user.
+	**Please Note**: in typical SUCCESS save scenario, the `message` field should not even be set.
 
 Else, you'll get an **HTTP 200-OK** status and a body informing you of the failure, with an error message:
 ```json
