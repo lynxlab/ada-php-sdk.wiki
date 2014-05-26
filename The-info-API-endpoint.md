@@ -1,4 +1,5 @@
-This page explains how to get course details.
+This page explains how to get course details.        
+Please note: This is a **public** ADA endpoint, therefore no Authentication Token is needed. You may still pass the token, but it wil be ignored by the endpoint.
 
 ## GET the course detail
 This is done by issuing a `GET` request to the `info` endpoint and has the following behaviour:
@@ -22,3 +23,18 @@ If the given `provider` does not match any provider name (i.e. no provider with 
 Else, you shall get an **HTTP 200-OK** response header together with a response body that will hold the requested informations as specified below.
 
 ### 2. NON-MULTIPROVIDER ADA environment
+
+The endpoint will return all providers courses of the provider whose name is detected by looking at the 3rd level domain of your ada installation URL.
+
+Sample _PHP_ code:
+```php
+$courses = $adasdk->get('info');
+```
+
+If the detected `provider` does not match any provider name (i.e. no provider with the passed name exists) you will get an **HTTP 500-Internal Server Error** response header together with the following response body:
+```json
+{"error_code":500,"error_message":"Server error: provider is not set"}
+```
+
+### Response Formats
+Beside the usual `JSON`, `XML` or `PHPArray` output formats you may request
