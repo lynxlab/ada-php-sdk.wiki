@@ -1,0 +1,1 @@
+[_ADA_] (http://ada.lynxlab.com/ada20) is an open source software released under the [GNU GPL] (http://www.gnu.org/licenses/old-licenses/gpl-2.0.html) © [Lynx srl] (http://www.lynxlab.com/)
