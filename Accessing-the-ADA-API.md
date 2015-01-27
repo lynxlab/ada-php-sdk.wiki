@@ -30,6 +30,7 @@ This paragraph describes how to access the _API_ endpoints in a _PHP_ applicatio
 	 * load a user in json format
 	 */
 	$user = $adasdk->get('users',array('id'=>A_USER_ID));
+    ```
 
 Each endpoint shall accept GET, POST, PUT or DELETE request depending on the resource type it's dealing with. _ADA PHP SDK_ exposes the `get`, `post`, `put`, and `delete` methods for easy access. Please refer to each endpoint documentation for further details, as well as for expected and returned variables listings. 
 
